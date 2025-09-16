@@ -1,0 +1,13 @@
+streamlit
+langchain
+langchain-community
+langchain-groq
+openai
+ollama
+tiktoken
+PyPDF2
+arxiv
+wikipedia
+validators
+youtube_transcript_api
+Pytube
